@@ -16,6 +16,24 @@ the final boss must be defeated by throwing collected bottles.
 The project was developed as part of my frontend development
 training at Developer Akademie.
 
+## Screenshots
+
+### Start Screen
+
+![Start Screen](docs/screenshots/start-screen.png)
+
+### Gameplay
+
+![Gameplay](docs/screenshots/gameplay.png)
+
+### Boss Fight
+
+![Boss Fight](docs/screenshots/boss-fight.png)
+
+### Mobile View
+
+![Mobile View](docs/screenshots/mobile.png)
+
 ## Features
 
 - Side-scrolling 2D game world
